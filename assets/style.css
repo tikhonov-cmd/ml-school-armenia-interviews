@@ -171,3 +171,6 @@ h3 { font-size: 1.06rem; margin: 1.4rem 0 .45rem; }
 
 .interviewer-note { background: var(--rail); border-left: 2px solid var(--line); padding: .35rem .7rem; margin: .4rem 0; font-size: .88rem; font-weight: 400; }
 .questions .transition { color: var(--ink); font-size: 1rem; margin-bottom: .35rem; }
+
+.language-switch { white-space: nowrap; font-size: .9rem; font-weight: 500; }
+.site-header nav .language-switch { padding: .3rem .65rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--paper); text-decoration: none; }
